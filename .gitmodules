@@ -1,6 +1,6 @@
 [submodule "whole_body_tracking"]
 	path = whole_body_tracking
-	url = git@github.com:HybridRobotics/whole_body_tracking.git
+	url = git@bitbucket.org:theconstructcore/whole_body_tracking.git
 [submodule "motion_tracking_controller"]
 	path = motion_tracking_controller
-	url = git@github.com:HybridRobotics/motion_tracking_controller.git
+	url = git@bitbucket.org:theconstructcore/motion_tracking_controller.git
