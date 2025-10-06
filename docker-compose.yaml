@@ -1,6 +1,6 @@
 services:
-  ros_humble:
-    image: osrf/ros:humble-desktop-full
+  ros_humble_beyondmimic:
+    image: theconstructai/ros-humble-beyondmimic
     container_name: ros_humble_beyondmimic
     environment:
       - DISPLAY=$DISPLAY
